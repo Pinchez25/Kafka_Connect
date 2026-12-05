@@ -111,7 +111,7 @@ services:
       ADVERTISED_HOST_NAME: connect-2
 
   postgres:
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     hostname: postgres
     command: [ "postgres", "-c", "wal_level=logical" ]
     ports:
